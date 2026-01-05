@@ -18,13 +18,13 @@
 
 ## 🖼️ Скриншоты
 ### Overview
-![Overview](images/overview.png)
+![Overview](Overview.png)
 
 ### Region Analysis
-![Region](images/region_analysis.png)
+![Region](region_analysis.png)
 
 ### Sub-Category Performance
-![SubCategory](images/performance_subcategory.png)
+![SubCategory](performance_subcategory.png)
 
 ## 🛠 Инструменты
 - Power BI
